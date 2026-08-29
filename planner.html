@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Planner · TripBuddy</title><link rel="icon" href="../assets/icons/plane.svg"><link rel="stylesheet" href="../css/style.css"></head><body>
+<header class="navbar"><div class="container nav-inner">
+<a class="brand" href="index.html"><span class="mark">✈</span>Trip<em>Buddy</em></a>
+<nav class="nav-links"><a class="" href="index.html">Home</a><a class="active" href="pages/planner.html">AI Planner</a><a class="" href="pages/discover.html">Discover</a><a class="" href="pages/buddies.html">Buddies</a><a class="" href="pages/events.html">Events</a><a class="" href="pages/budget.html">Budget</a></nav>
+<div class="nav-actions"><a class="login" href="pages/login.html">Log in</a><a class="btn btn-primary" href="pages/planner.html">Start planning →</a></div>
+<button class="menu">☰</button></div></header><main><section class="section"><div class="container"><div class="section-head"><div><div class="eyebrow">AI TRIP PLANNER</div><h2>Build a trip that<br><span>feels like you.</span></h2></div><p>Use this front-end prototype to generate a sample itinerary. It is structured for later AI API integration.</p></div>
+<div class="card" style="padding:30px"><div class="form-grid">
+<div class="field"><label>DESTINATION</label><input id="destination" value="Goa, India"></div>
+<div class="field"><label>TRAVEL DATES</label><input value="12 Dec — 15 Dec"></div>
+<div class="field"><label>TRAVELLERS</label><select><option>2 travellers</option><option>Solo</option><option>3 travellers</option><option>4+ travellers</option></select></div>
+<div class="field"><label>TRAVEL STYLE</label><select id="style"><option>Adventure</option><option>Relaxed</option><option>Culture</option><option>Foodie</option></select></div>
+<div class="field full"><label>INTERESTS</label><div class="choice-row"><button class="choice active">🏖️ Beaches</button><button class="choice">🥾 Trekking</button><button class="choice">🍜 Food</button><button class="choice">🎨 Culture</button><button class="choice">🎵 Nightlife</button></div></div>
+<div class="field full"><label>BUDGET</label><div class="choice-row" id="budgets"><button class="choice active">₹15k</button><button class="choice">₹25k</button><button class="choice">₹50k+</button></div></div>
+<div class="full"><button class="btn btn-primary" id="generate">✦ Generate itinerary</button></div></div></div>
+<div class="result card" id="result"><div class="row"><div><span class="pill">AI GENERATED SAMPLE</span><h2 id="resultTitle">3 days in Goa</h2><p class="muted" id="resultSub">Adventure · ₹15k · personalized plan</p></div><img src="../assets/icons/plane.svg" style="width:55px"></div>
+<div class="grid-3"><article class="card feature"><span class="pill">DAY 01</span><h3>Beach + Sunset</h3><p>Calangute → Fort Aguada → sunset by the sea.</p></article><article class="card feature"><span class="pill">DAY 02</span><h3>Local Culture</h3><p>Old Goa → Panjim → local food trail.</p></article><article class="card feature"><span class="pill">DAY 03</span><h3>Adventure</h3><p>Water activity → hidden café → evening market.</p></article></div></div>
+</div></section></main><footer><div class="container footer-grid">
+<div><div class="footer-brand">✈ TripBuddy</div><p>Plan · Explore · Connect.<br>Professional travel ecosystem front-end.</p></div>
+<div><h4>Explore</h4><a href="pages/discover.html">Destinations</a><a href="pages/events.html">Events</a><a href="pages/buddies.html">Travel Buddies</a></div>
+<div><h4>Plan</h4><a href="pages/planner.html">AI Planner</a><a href="pages/budget.html">Smart Budget</a><a href="pages/dashboard.html">Dashboard</a></div>
+<div><h4>Company</h4><a href="pages/about.html">About</a><a href="pages/contact.html">Contact</a><a href="pages/login.html">Account</a></div>
+</div></footer><div class="toast" id="toast"></div><script src="../js/app.js"></script><script>document.querySelector("#generate").onclick=()=>{let d=document.querySelector("#destination").value||"your destination";let s=document.querySelector("#style").value;let b=document.querySelector("#budgets .active").textContent;document.querySelector("#resultTitle").textContent=`3 days in ${d}`;document.querySelector("#resultSub").textContent=`${s} · ${b} · personalized sample plan`;toast("✦ Itinerary generated!");};</script></body></html>

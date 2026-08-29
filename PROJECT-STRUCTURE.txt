@@ -1,0 +1,25 @@
+TripBuddy-Pro-Website/
+├── index.html
+├── css/
+│   └── style.css
+├── js/
+│   └── app.js
+├── assets/
+│   ├── logos/
+│   ├── icons/
+│   ├── images/
+│   └── ui/
+├── data/
+│   ├── destinations.json
+│   └── events.json
+└── pages/
+    ├── planner.html
+    ├── discover.html
+    ├── buddies.html
+    ├── events.html
+    ├── budget.html
+    ├── dashboard.html
+    ├── itinerary.html
+    ├── about.html
+    ├── contact.html
+    └── login.html

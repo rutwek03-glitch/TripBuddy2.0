@@ -1,0 +1,20 @@
+[
+  {
+    "title": "Beach Festival",
+    "city": "Goa",
+    "date": "2026-12-21",
+    "category": "Music"
+  },
+  {
+    "title": "Music Concert",
+    "city": "Mumbai",
+    "date": "2027-01-12",
+    "category": "Concert"
+  },
+  {
+    "title": "Cultural Fest",
+    "city": "Jaipur",
+    "date": "2027-02-05",
+    "category": "Culture"
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Goa",
+    "country": "India",
+    "category": "Beach",
+    "tags": [
+      "beach",
+      "food",
+      "nightlife"
+    ]
+  },
+  {
+    "name": "Manali",
+    "country": "India",
+    "category": "Adventure",
+    "tags": [
+      "mountains",
+      "trekking",
+      "snow"
+    ]
+  },
+  {
+    "name": "Jaipur",
+    "country": "India",
+    "category": "Culture",
+    "tags": [
+      "heritage",
+      "food",
+      "markets"
+    ]
+  },
+  {
+    "name": "Paris",
+    "country": "France",
+    "category": "City",
+    "tags": [
+      "art",
+      "cafes",
+      "culture"
+    ]
+  },
+  {
+    "name": "Kyoto",
+    "country": "Japan",
+    "category": "Heritage",
+    "tags": [
+      "temples",
+      "food",
+      "tradition"
+    ]
+  },
+  {
+    "name": "Dubai",
+    "country": "UAE",
+    "category": "City",
+    "tags": [
+      "skylines",
+      "shopping",
+      "experiences"
+    ]
+  }
+]

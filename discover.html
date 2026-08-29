@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Discover · TripBuddy</title><link rel="icon" href="../assets/icons/plane.svg"><link rel="stylesheet" href="../css/style.css"></head><body>
+<header class="navbar"><div class="container nav-inner">
+<a class="brand" href="index.html"><span class="mark">✈</span>Trip<em>Buddy</em></a>
+<nav class="nav-links"><a class="" href="index.html">Home</a><a class="" href="pages/planner.html">AI Planner</a><a class="active" href="pages/discover.html">Discover</a><a class="" href="pages/buddies.html">Buddies</a><a class="" href="pages/events.html">Events</a><a class="" href="pages/budget.html">Budget</a></nav>
+<div class="nav-actions"><a class="login" href="pages/login.html">Log in</a><a class="btn btn-primary" href="pages/planner.html">Start planning →</a></div>
+<button class="menu">☰</button></div></header><main><section class="section"><div class="container"><div class="section-head"><div><div class="eyebrow">DISCOVER</div><h2>Find your next<br><span>favorite place.</span></h2></div><p>Search the destination catalog and explore experiences built around different travel vibes.</p></div>
+<div class="searchbar card" style="padding:14px;margin-bottom:25px"><input id="search" placeholder="Search Goa, mountains, culture..."><button class="btn btn-primary" id="searchBtn">Search</button></div>
+<div class="grid-3" id="destinations">
+<a class="dest" data-name="goa beach india" style="background:url('../assets/images/goa-card.svg') center/cover"><div class="dest-info"><span>BEACHES · INDIA</span><h3>Goa</h3><p>Sun, sand & local life</p></div></a>
+<a class="dest" data-name="manali mountain india" style="background:url('../assets/images/manali-card.svg') center/cover"><div class="dest-info"><span>ADVENTURE · INDIA</span><h3>Manali</h3><p>Mountains & trails</p></div></a>
+<a class="dest" data-name="jaipur culture india" style="background:url('../assets/images/jaipur-card.svg') center/cover"><div class="dest-info"><span>CULTURE · INDIA</span><h3>Jaipur</h3><p>Heritage & food</p></div></a>
+<a class="dest" data-name="paris city france" style="background:url('../assets/images/paris-card.svg') center/cover"><div class="dest-info"><span>CITY · FRANCE</span><h3>Paris</h3><p>Art & cafés</p></div></a>
+<a class="dest" data-name="kyoto heritage japan" style="background:url('../assets/images/kyoto-card.svg') center/cover"><div class="dest-info"><span>HERITAGE · JAPAN</span><h3>Kyoto</h3><p>Tradition & food</p></div></a>
+<a class="dest" data-name="dubai city uae" style="background:url('../assets/images/dubai-card.svg') center/cover"><div class="dest-info"><span>CITY · UAE</span><h3>Dubai</h3><p>Skylines & experiences</p></div></a>
+</div></div></section></main><footer><div class="container footer-grid">
+<div><div class="footer-brand">✈ TripBuddy</div><p>Plan · Explore · Connect.<br>Professional travel ecosystem front-end.</p></div>
+<div><h4>Explore</h4><a href="pages/discover.html">Destinations</a><a href="pages/events.html">Events</a><a href="pages/buddies.html">Travel Buddies</a></div>
+<div><h4>Plan</h4><a href="pages/planner.html">AI Planner</a><a href="pages/budget.html">Smart Budget</a><a href="pages/dashboard.html">Dashboard</a></div>
+<div><h4>Company</h4><a href="pages/about.html">About</a><a href="pages/contact.html">Contact</a><a href="pages/login.html">Account</a></div>
+</div></footer><div class="toast" id="toast"></div><script src="../js/app.js"></script><script>document.querySelector("#searchBtn").onclick=()=>{const q=document.querySelector("#search").value.toLowerCase();document.querySelectorAll("#destinations .dest").forEach(c=>c.style.display=(!q||c.dataset.name.includes(q))?"block":"none");toast(q?`Showing results for "${q}"`:"Showing all destinations");};</script></body></html>
